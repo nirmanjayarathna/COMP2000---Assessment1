@@ -1,0 +1,4 @@
+Model,Parameters,MACs (M),Train loss,Train acc (%),Best val acc (%),Best val epoch,Final val acc (%),Final val loss,Min val loss epoch,Test acc (%),Gap train-test (pts),Epoch time (s)
+Narrow 16-32,25578,1.64,0.5191,81.76,70.96,24,69.38,0.9885,12,67.7,14.06,10.4
+Medium 32-64,60362,5.64,0.1465,95.13,72.22,10,69.34,1.5037,9,67.78,27.35,10.9
+Wide 64-128,157578,20.73,0.0623,98.0,72.76,9,70.74,1.9309,6,69.13,28.87,10.4

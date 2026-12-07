@@ -1,0 +1,4 @@
+Model,Parameters,MACs (M),Train loss,Train acc (%),Best val acc (%),Best val epoch,Final val acc (%),Final val loss,Min val loss epoch,Test acc (%),Gap train-test (pts),Epoch time (s)
+2 conv layers,60362,5.64,0.1465,95.13,72.22,10,69.34,1.5037,9,67.78,27.35,10.9
+3 conv layers,113738,10.34,0.0644,97.74,75.74,14,73.18,1.9674,8,72.5,25.24,10.7
+4 conv layers,398666,15.05,0.0353,98.8,76.18,8,74.82,1.9761,5,74.22,24.58,11.0

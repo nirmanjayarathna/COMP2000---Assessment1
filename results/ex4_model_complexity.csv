@@ -1,0 +1,7 @@
+,Series,Model,Kernels per conv layer,Conv layers,Trainable layers,Final feature map,Parameters,MACs (M)
+0,Width,Narrow 16-32,16-32,2,3,8x8,25578,1.64
+1,Width,Medium 32-64,32-64,2,3,8x8,60362,5.64
+2,Width,Wide 64-128,64-128,2,3,8x8,157578,20.73
+3,Depth,2 conv layers,32-64,2,3,8x8,60362,5.64
+4,Depth,3 conv layers,32-64-128,3,4,4x4,113738,10.34
+5,Depth,4 conv layers,32-64-128-256,4,5,2x2,398666,15.05

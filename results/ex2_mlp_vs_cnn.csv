@@ -1,0 +1,12 @@
+,MLP,CNN
+Parameters,1707274,60362
+MACs (M),1.71,5.64
+Train acc (%),92.25,95.13
+Best val acc (%),54.2,72.22
+Final val acc (%),52.14,69.34
+Final val loss,3.2962,1.5037
+Min val loss epoch,5,9
+Test acc (%),51.67,67.78
+Test loss,3.3185,1.5849
+Gap train-test (pts),40.58,27.35
+Epoch time (s),10.6,10.9

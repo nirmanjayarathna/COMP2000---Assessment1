@@ -1,0 +1,13 @@
+,MLP
+Parameters,1707274
+Train acc (%),92.25
+Train loss,0.2214
+Best val acc (%),54.2
+Best val epoch,10
+Final val acc (%),52.14
+Final val loss,3.2962
+Min val loss epoch,5
+Test acc (%),51.67
+Test loss,3.3185
+Gap train-test (pts),40.58
+Epoch time (s),10.6

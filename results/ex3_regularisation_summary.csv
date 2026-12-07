@@ -1,0 +1,5 @@
+Model,Train acc (%),Test acc (%),Gap train-test (pts),Best val acc (%),Best val epoch,Final val acc (%),Final val loss,Min val loss epoch,Test loss,Epoch time (s),Test acc change vs baseline (pts),Gap change vs baseline (pts)
+Baseline,95.13,67.78,27.35,72.22,10,69.34,1.5037,9,1.5849,10.9,0.0,0.0
+Dropout,86.65,76.15,10.5,76.52,30,76.52,0.6929,30,0.7027,10.2,8.37,-16.85
+Augmentation,78.32,75.4,2.92,77.88,28,76.34,0.6854,29,0.7053,25.3,7.62,-24.42
+Dropout + augmentation,76.74,75.22,1.52,76.42,28,76.34,0.7091,28,0.7251,25.7,7.44,-25.83
